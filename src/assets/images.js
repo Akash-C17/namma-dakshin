@@ -1,69 +1,62 @@
-export const delivery_bike_icon = require("./banner/2.png");
-export const banner_image_spags =  require("./banner/1.jpeg");
-export const user_profile =  require("./banner/3.png");
+import hero_feast from "./south_indian/hero-feast.jpg";
+import masala_dosa from "./south_indian/masala-dosa.jpg";
+import rava_dosa from "./south_indian/rava-dosa.jpg";
+import uttapam from "./south_indian/uttapam.jpg";
+import pesarattu from "./south_indian/pesarattu.jpg";
+import idli_sambar from "./south_indian/idli-sambar.jpg";
+import medu_vada from "./south_indian/medu-vada.jpg";
+import pongal from "./south_indian/pongal.jpg";
+import hyderabadi_biryani from "./south_indian/hyderabadi-biryani.jpg";
+import bisi_bele_bath from "./south_indian/bisi-bele-bath.jpg";
+import curd_rice from "./south_indian/curd-rice.jpg";
+import chettinad_chicken from "./south_indian/chettinad-chicken.jpg";
+import malabar_parotta from "./south_indian/malabar-parotta.jpg";
+import appam_stew from "./south_indian/appam-stew.jpg";
+import rasam from "./south_indian/rasam.jpg";
+import filter_coffee from "./south_indian/filter-coffee.jpg";
+import mysore_pak from "./south_indian/mysore-pak.jpg";
+import payasam from "./south_indian/payasam.jpg";
 
-export const pizza_icon = require("./menu/pizza.png")
-export const burger_icon = require("./menu/hamburger.png")
-export const hotdog_icon = require("./menu/hotdog.png")
-export const taco_icon = require("./menu/sushi.png")
-export const snack_icon = require("./menu/fries.png")
-export const drink_icon = require("./menu/drink.png")
-export const noodle_icon = require("./menu/noodle.png")
-
-export const baked_fries = require("./food/baked-fries.jpg");
-export const burger_1 = require("./food/burger-restaurant-2.jpg")
-export const burger_2 = require("./food/burger-restaurant.jpg")
-export const chicago_hot_dog = require("./food/chicago-hot-dog.jpg")
-export const crispy_chicken_burger = require("./food/crispy-chicken-burger.jpg");
-export const fries = require("./food/fries-restaurant.jpg");
-export const hawaiian_pizza = require("./food/hawaiian-pizza.jpg");
-export const chicken_burger = require("./food/honey-mustard-chicken-burger.jpg");
-export const hotdog_2 = require("./food/hot-dog-restaurant.jpg");
-export const ice_kacang = require("./food/ice-kacang.jpg");
-export const japanese_restaurant = require("./food/japanese-restaurant.jpg");
-export const biriyani = require("./food/nasi-briyani-mutton.jpg");
-export const noodle_soup = require("./food/noodle-shop.jpg");
-export const pizza_1 = require("./food/pizza-restaurant.jpg");
-export const pizza_2 = require("./food/pizza.jpg");
-export const salad = require("./food/salad.jpg");
-export const sushi = require("./food/sushi.jpg");
-export const ice_coffee = require("./food/teh-c-peng.jpg")
-export const tomato_pasta = require("./food/tomato-pasta.jpg");
-export const kolo_me = require("./food/kolo-mee.jpg")
+export {
+  hero_feast,
+  masala_dosa,
+  rava_dosa,
+  uttapam,
+  pesarattu,
+  idli_sambar,
+  medu_vada,
+  pongal,
+  hyderabadi_biryani,
+  bisi_bele_bath,
+  curd_rice,
+  chettinad_chicken,
+  malabar_parotta,
+  appam_stew,
+  rasam,
+  filter_coffee,
+  mysore_pak,
+  payasam,
+};
 
 const images = {
-    delivery_bike_icon,
-    banner_image_spags,
-    user_profile,
-    pizza_icon,
-    
-    burger_icon,
-    hotdog_icon,
-    taco_icon,
-    snack_icon,
-    drink_icon,
-    noodle_icon,
-
-    baked_fries,
-    burger_1,
-    burger_2,
-    chicago_hot_dog,
-    crispy_chicken_burger,
-    fries,
-    hawaiian_pizza,
-    chicken_burger,
-    hotdog_2,
-    ice_kacang,
-    japanese_restaurant,
-    biriyani,
-    noodle_soup,
-    pizza_1,
-    pizza_2,
-    salad,
-    sushi,
-    ice_coffee,
-    tomato_pasta,
-    kolo_me
-}
+  hero_feast,
+  masala_dosa,
+  rava_dosa,
+  uttapam,
+  pesarattu,
+  idli_sambar,
+  medu_vada,
+  pongal,
+  hyderabadi_biryani,
+  bisi_bele_bath,
+  curd_rice,
+  chettinad_chicken,
+  malabar_parotta,
+  appam_stew,
+  rasam,
+  filter_coffee,
+  mysore_pak,
+  payasam,
+};
 
 export default images;
