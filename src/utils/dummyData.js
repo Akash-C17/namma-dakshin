@@ -1,270 +1,493 @@
 import { images } from "../assets";
 
+export const restaurantInfo = {
+  name: "Namma Dakshin",
+  tagline: "Authentic Flavours of South India",
+  subtitle: "Stone-ground batters, freshly roasted Chettinad spices, and brass-brewed Kumbakonam coffee.",
+  freeDeliveryThreshold: 499,
+  deliveryFee: 40,
+  gstRate: 0.05,
+  promoCode: "DAKSHIN15",
+  promoDiscountRate: 0.15,
+};
+
+export const branchesData = [
+  {
+    id: "chennai",
+    city: "Chennai",
+    area: "Anna Nagar East",
+    address: "42, 2nd Avenue, Anna Nagar, Chennai 600102",
+    hours: "7:00 AM – 10:30 PM",
+    phone: "+91 44 2621 4890",
+    specialty: "Traditional Banana Leaf Sadhya & Degree Coffee",
+  },
+  {
+    id: "bengaluru",
+    city: "Bengaluru",
+    area: "Indiranagar",
+    address: "100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038",
+    hours: "7:00 AM – 11:00 PM",
+    phone: "+91 80 4123 7721",
+    specialty: "Benne Masala Dosa & Bisi Bele Bath",
+  },
+  {
+    id: "kochi",
+    city: "Kochi",
+    area: "Fort Kochi",
+    address: "18, Princess Street, Fort Kochi, Kerala 682001",
+    hours: "7:30 AM – 10:30 PM",
+    phone: "+91 484 221 5340",
+    specialty: "Lacy Appam, Malabar Parotta & Coconut Stew",
+  },
+];
+
 export const menuData = [
-    {
-        id: 1,
-        name: "pizza",
-        menu_image: images.pizza_icon
-    },
-    {
-        id: 2,
-        name: "Burgers",
-        menu_image: images.burger_icon
-    },
-    {
-        id: 3,
-        name: "Hotdog",
-        menu_image: images.hotdog_icon
-    },
-    {
-        id: 4,
-        name: "Tacos",
-        menu_image: images.taco_icon
-    },
-    {
-        id: 5,
-        name: "Snacks",
-        menu_image: images.snack_icon
-    },
-    {
-        id: 6,
-        name: "Drinks",
-        menu_image: images.drink_icon
-    },
-    {
-        id: 7,
-        name: "Noodles",
-        menu_image: images.noodle_icon
-    },
-    
-]
+  {
+    id: 1,
+    name: "Dosa & Uttapam",
+    tagline: "Crisp & Golden",
+    menu_image: images.masala_dosa,
+  },
+  {
+    id: 2,
+    name: "Idli & Tiffin",
+    tagline: "Steamed Morning Classics",
+    menu_image: images.idli_sambar,
+  },
+  {
+    id: 3,
+    name: "Rice & Biryani",
+    tagline: "Aromatic Heritage Grains",
+    menu_image: images.hyderabadi_biryani,
+  },
+  {
+    id: 4,
+    name: "Chettinad & Curries",
+    tagline: "Roasted Spice Craft",
+    menu_image: images.chettinad_chicken,
+  },
+  {
+    id: 5,
+    name: "Kerala Specials",
+    tagline: "Coconut & Curry Leaf",
+    menu_image: images.appam_stew,
+  },
+  {
+    id: 6,
+    name: "Filter Coffee",
+    tagline: "Brass Davara Brews",
+    menu_image: images.filter_coffee,
+  },
+  {
+    id: 7,
+    name: "Sweets & Payasam",
+    tagline: "Festive Mithai",
+    menu_image: images.mysore_pak,
+  },
+];
 
 export const foodData = [
-    {
-        id: 1,
-        name: "Crispy Chicken Burger",
-        description: "Burger with crispy chicken, cheese and lettuce",
-        price: 15,
-        food_image: images?.crispy_chicken_burger,
-        menu_id: 2,
-        restarant_id: 1,
-        status: true,
-    },
-    {
-        id: 2,
-        name: "Crispy Baked French Fries",
-        description: "Crispy Baked French Fries",
-        price: 8,
-        food_image: images?.baked_fries,
-        menu_id: 5,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 3,
-        name: "Chicken Burger with Honey Mustard",
-        description: "Crispy Chicken Burger with Honey Mustard Coleslaw",
-        price: 25,
-        food_image: images?.burger_1,
-        menu_id: 2,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 4,
-        name: "Chicago Style Hot Dog",
-        description: "Fresh tomatoes, all beef hot dogs",
-        price: 20,
-        food_image: images?.chicago_hot_dog,
-        menu_id: 3,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 5,
-        name: "Spiced Fries",
-        description: "Spicy french fries",
-        price: 8,
-        food_image: images?.fries,
-        menu_id: 5,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 6,
-        name: "Hawaiian Pizza",
-        description: "Canadian bacon, homemade pizza crust, pizza sauce",
-        price: 15,
-        food_image: images?.fries,
-        menu_id: 1,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 8,
-        name: "Kolo Mee",
-        description: "Noodles with char siu",
-        price: 5,
-        food_image: images?.kolo_me,
-        menu_id: 7,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 9,
-        name: "Sushi sets",
-        description: "Fresh salmon, sushi rice, fresh juicy avocado",
-        price: 50,
-        food_image: images?.japanese_restaurant,
-        menu_id: 4,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 10,
-        name: "Spicy mustard hot dog",
-        description: "Fresh tomatoes, all beef hot dogs",
-        price: 20,
-        food_image: images?.hotdog_2,
-        menu_id: 3,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 11,
-        name: "Briyani with Mutton",
-        description: "A traditional Swahili rice dish with mutton",
-        price: 12,
-        food_image: images?.biriyani,
-        menu_id: 5,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 12,
-        name: "Noodle Soup",
-        description: "Vermicelli noodles, cooked prawns",
-        price: 25,
-        food_image: images?.noodle_soup,
-        menu_id: 5,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 13,
-        name: "Tomato & Basil Pizza",
-        description: "Fresh tomatoes, aromatic basil pesto and melted bocconcini",
-        price: 20,
-        food_image: images?.pizza_1,
-        menu_id: 1,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 14,
-        name: "Italian Paperoni",
-        description: "Fresh tomatoes, aromatic basil pesto and melted bocconcini",
-        price: 15,
-        food_image: images?.pizza_2,
-        menu_id: 1,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 15,
-        name: "Mediterranean Chopped Salad",
-        description: "Finely chopped lettuce, tomatoes, cucumbers",
-        price: 10,
-        food_image: images?.salad,
-        menu_id: 5,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 16,
-        name: "Blue fish tuna sushi",
-        description: "Finely chopped lettuce, tomatoes, cucumbers",
-        price: 15,
-        food_image: images?.sushi,
-        menu_id: 5,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 16,
-        name: "Ice cold coffee",
-        description: "Chilled ice cold coffee drink",
-        price: 5,
-        food_image: images?.ice_coffee,
-        menu_id: 6,
-        restarant_id: 1,
-        status: true
-    },
-    {
-        id: 17,
-        name: "Tomato pasta",
-        description: "Tomato pasta",
-        price: 5,
-        food_image: images?.tomato_pasta,
-        menu_id: 7,
-        restarant_id: 1,
-        status: true
-    },
-]
+  {
+    id: 1,
+    name: "Mysore Ghee Masala Dosa",
+    region: "Karnataka",
+    description:
+      "Crisp fermented rice-lentil crepe smeared with fiery Mysore red garlic chutney, stuffed with turmeric-tempered potato masala and finished with pure A2 ghee.",
+    price: 165,
+    food_image: images.masala_dosa,
+    menu_id: 1,
+    isVeg: true,
+    spiceLevel: "Medium",
+    rating: 4.9,
+    reviews: 342,
+    prepTime: "12 mins",
+    bestseller: true,
+    ingredients: ["Sona Masoori Rice", "Urad Dal", "Mysore Red Chutney", "Potato Masala", "Pure Ghee", "Coconut Chutney"],
+  },
+  {
+    id: 2,
+    name: "Onion Rava Roast Dosa",
+    region: "Tamil Nadu",
+    description:
+      "Lacy, paper-thin semolina and rice flour crepe studded with caramelized shallots, cracked black pepper, cumin, and curry leaves.",
+    price: 150,
+    food_image: images.rava_dosa,
+    menu_id: 1,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.7,
+    reviews: 198,
+    prepTime: "14 mins",
+    bestseller: false,
+    ingredients: ["Bombay Rava", "Rice Flour", "Pearl Onions", "Black Pepper", "Cumin", "Tiffin Sambar"],
+  },
+  {
+    id: 3,
+    name: "Panchratna Onion Uttapam",
+    region: "Tamil Nadu",
+    description:
+      "Thick, pillowy stone-ground uttapam topped with crunchy onions, ripe tomatoes, green chillies, grated carrot, and fresh coriander.",
+    price: 145,
+    food_image: images.uttapam,
+    menu_id: 1,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.6,
+    reviews: 154,
+    prepTime: "15 mins",
+    bestseller: false,
+    ingredients: ["Fermented Batter", "Red Onions", "Tomatoes", "Coriander", "Ginger Chutney"],
+  },
+  {
+    id: 4,
+    name: "Andhra MLA Pesarattu",
+    region: "Andhra Pradesh",
+    description:
+      "Protein-rich green moong dal crepe stuffed with spiced semolina upma and served with tangy allam (ginger-tamarind) pachadi.",
+    price: 155,
+    food_image: images.pesarattu,
+    menu_id: 1,
+    isVeg: true,
+    spiceLevel: "Medium",
+    rating: 4.8,
+    reviews: 129,
+    prepTime: "15 mins",
+    bestseller: false,
+    ingredients: ["Whole Green Gram", "Ginger", "Green Chillies", "Rava Upma", "Allam Pachadi"],
+  },
+  {
+    id: 5,
+    name: "Mallige Idli & Sambar",
+    region: "Tamil Nadu",
+    description:
+      "Three cloud-soft jasmine-steamed idlis served with drumstick arachuvitta sambar, roasted tomato-garlic chutney, and fresh coconut chutney.",
+    price: 110,
+    food_image: images.idli_sambar,
+    menu_id: 2,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.9,
+    reviews: 410,
+    prepTime: "10 mins",
+    bestseller: true,
+    ingredients: ["Idli Rice", "Whole Urad Dal", "Drumstick Sambar", "Coconut Chutney", "Idli Podi"],
+  },
+  {
+    id: 6,
+    name: "Crispy Medu Vada Trio",
+    region: "Udupi",
+    description:
+      "Golden, shatteringly crisp urad dal savoury doughnuts seasoned with crushed peppercorns, ginger, and curry leaves. Served with hot sambar.",
+    price: 120,
+    food_image: images.medu_vada,
+    menu_id: 2,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.8,
+    reviews: 276,
+    prepTime: "10 mins",
+    bestseller: true,
+    ingredients: ["Urad Dal", "Whole Black Pepper", "Curry Leaves", "Fresh Ginger", "Coconut Chutney"],
+  },
+  {
+    id: 7,
+    name: "Kovil Ghee Ven Pongal",
+    region: "Tamil Nadu",
+    description:
+      "Velvety temple-style rice and split moong lentil comfort bowl tempered with roasted cashews, cumin, black pepper, and aromatic ghee.",
+    price: 135,
+    food_image: images.pongal,
+    menu_id: 2,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.8,
+    reviews: 185,
+    prepTime: "12 mins",
+    bestseller: false,
+    ingredients: ["Raw Rice", "Yellow Moong Dal", "Cashews", "Cracked Pepper", "Ghee", "Brinjal Gothsu"],
+  },
+  {
+    id: 8,
+    name: "Hyderabadi Dum Chicken Biryani",
+    region: "Telangana",
+    description:
+      "Slow-cooked kacchi dum biryani layered with saffron basmati rice, spiced tender chicken, caramelized birista, mint, and mirchi ka salan.",
+    price: 340,
+    food_image: images.hyderabadi_biryani,
+    menu_id: 3,
+    isVeg: false,
+    spiceLevel: "Fiery",
+    rating: 4.9,
+    reviews: 520,
+    prepTime: "22 mins",
+    bestseller: true,
+    ingredients: ["Aged Basmati", "Marinated Chicken", "Saffron Milk", "Mint & Fried Onions", "Mirchi Salan", "Raita"],
+  },
+  {
+    id: 9,
+    name: "Mysuru Bisi Bele Bath",
+    region: "Karnataka",
+    description:
+      "Hearty heritage lentil-rice medley simmered with tamarind, seasonal vegetables, and house-roasted Byadagi chilli spice blend, topped with boondi.",
+    price: 175,
+    food_image: images.bisi_bele_bath,
+    menu_id: 3,
+    isVeg: true,
+    spiceLevel: "Medium",
+    rating: 4.7,
+    reviews: 164,
+    prepTime: "16 mins",
+    bestseller: false,
+    ingredients: ["Toor Dal", "Sona Masoori Rice", "Byadagi Chilli", "Tamarind", "Ghee", "Kara Boondi"],
+  },
+  {
+    id: 10,
+    name: "Temple Curd Rice & Pickle",
+    region: "Tamil Nadu",
+    description:
+      "Creamy cooling yogurt rice finished with mustard seeds, pomegranate jewels, curry leaves, green chilli, and traditional Avakkai mango pickle.",
+    price: 130,
+    food_image: images.curd_rice,
+    menu_id: 3,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.8,
+    reviews: 215,
+    prepTime: "8 mins",
+    bestseller: false,
+    ingredients: ["Fresh Curd", "Soft Rice", "Pomegranate", "Mustard & Curry Leaves", "Mango Avakkai"],
+  },
+  {
+    id: 11,
+    name: "Grand Banana Leaf Sadhya",
+    region: "Kerala",
+    description:
+      "Festive 14-item traditional South Indian feast served on fresh banana leaf with sambar, rasam, avial, kootu, poriyal, papadam, curd, and payasam.",
+    price: 360,
+    food_image: images.hero_feast,
+    menu_id: 3,
+    isVeg: true,
+    spiceLevel: "Medium",
+    rating: 5.0,
+    reviews: 289,
+    prepTime: "18 mins",
+    bestseller: true,
+    ingredients: ["Matta / Ponni Rice", "Avial", "Sambar & Rasam", "Thoran", "Papadam", "Payasam"],
+  },
+  {
+    id: 12,
+    name: "Karaikudi Chicken Chettinad",
+    region: "Tamil Nadu",
+    description:
+      "Signature Chettinad chicken curry slow-simmered with roasted star anise, kalpasi (stone flower), fennel, Tellicherry pepper, and fresh coconut.",
+    price: 320,
+    food_image: images.chettinad_chicken,
+    menu_id: 4,
+    isVeg: false,
+    spiceLevel: "Fiery",
+    rating: 4.9,
+    reviews: 312,
+    prepTime: "20 mins",
+    bestseller: true,
+    ingredients: ["Free-Range Chicken", "Kalpasi", "Fennel & Star Anise", "Shallots", "Curry Leaves", "Gingelly Oil"],
+  },
+  {
+    id: 13,
+    name: "Madurai Bun Parotta & Salna",
+    region: "Tamil Nadu",
+    description:
+      "Two flaky, multi-layered hand-tossed parottas crisped on a cast-iron griddle and served with rich Madurai pepper-fennel kurma salna.",
+    price: 185,
+    food_image: images.malabar_parotta,
+    menu_id: 4,
+    isVeg: true,
+    spiceLevel: "Medium",
+    rating: 4.8,
+    reviews: 245,
+    prepTime: "15 mins",
+    bestseller: false,
+    ingredients: ["Flaky Layered Parotta", "Coconut-Fennel Salna", "Curry Leaves", "Black Pepper"],
+  },
+  {
+    id: 14,
+    name: "Pepper Tamarind Milagu Rasam",
+    region: "Tamil Nadu",
+    description:
+      "Soul-warming, aromatic clear spiced broth brewed with heirloom tomatoes, aged tamarind, roasted cumin, garlic, and freshly pounded black pepper.",
+    price: 95,
+    food_image: images.rasam,
+    menu_id: 4,
+    isVeg: true,
+    spiceLevel: "Medium",
+    rating: 4.7,
+    reviews: 142,
+    prepTime: "8 mins",
+    bestseller: false,
+    ingredients: ["Heirloom Tomato", "Tamarind", "Tellicherry Pepper", "Cumin", "Garlic", "Coriander"],
+  },
+  {
+    id: 15,
+    name: "Kerala Appam & Coconut Stew",
+    region: "Kerala",
+    description:
+      "Two delicate fermented rice hoppers with crisp lacy edges and fluffy centers paired with velvety spiced coconut milk vegetable ishtu.",
+    price: 210,
+    food_image: images.appam_stew,
+    menu_id: 5,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.9,
+    reviews: 267,
+    prepTime: "15 mins",
+    bestseller: true,
+    ingredients: ["Fermented Rice Appam", "First-Press Coconut Milk", "Cardamom", "Cloves", "Seasonal Vegetables"],
+  },
+  {
+    id: 16,
+    name: "Kumbakonam Degree Filter Coffee",
+    region: "Tamil Nadu",
+    description:
+      "Chikmagalur peaberry decoction slow-dripped in brass filters, whipped with boiling farm milk and served frothing in a traditional davara tumbler.",
+    price: 75,
+    food_image: images.filter_coffee,
+    menu_id: 6,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.9,
+    reviews: 618,
+    prepTime: "5 mins",
+    bestseller: true,
+    ingredients: ["80:20 Arabica-Chicory Decoction", "Full-Cream Farm Milk", "Unrefined Cane Sugar"],
+  },
+  {
+    id: 17,
+    name: "Royal Ghee Mysore Pak",
+    region: "Karnataka",
+    description:
+      "Melt-in-the-mouth heritage gram-flour fudge slow-cooked in pure clarified butter until golden and honeycomb-light.",
+    price: 140,
+    food_image: images.mysore_pak,
+    menu_id: 7,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.8,
+    reviews: 204,
+    prepTime: "5 mins",
+    bestseller: false,
+    ingredients: ["Roasted Besan", "Pure Cow Ghee", "Cane Sugar", "Green Cardamom"],
+  },
+  {
+    id: 18,
+    name: "Saffron Cashew Semiya Payasam",
+    region: "Kerala",
+    description:
+      "Silky roasted vermicelli milk pudding infused with Kashmiri saffron, crushed cardamom, golden raisins, and ghee-toasted cashews.",
+    price: 130,
+    food_image: images.payasam,
+    menu_id: 7,
+    isVeg: true,
+    spiceLevel: "Mild",
+    rating: 4.9,
+    reviews: 233,
+    prepTime: "8 mins",
+    bestseller: false,
+    ingredients: ["Roasted Vermicelli", "Reduced Milk", "Kashmiri Saffron", "Ghee Cashews", "Cardamom"],
+  },
+];
 
 export const userProfile = {
-    id: 1,
-    first_name: "Jeremy",
-    last_name: "Mathews",
-    avatar: images.user_profile,
-    user_type: "user",
-    authenticated: false,
-    cards: [
-        {
-            id: 1,
-            type: "VISA",
-            balance: 1560,
-            card_number: 5467895445,
-            holder_name: "Jeremy Mathews",
-            expiry_date: "07/27"
-        }
-    ]
-}
+  id: 1,
+  first_name: "Arjun",
+  last_name: "Nair",
+  email: "arjun.nair@nammadakshin.in",
+  phone: "+91 98401 55210",
+  user_type: "Dakshin Club Member",
+  authenticated: true,
+  defaultAddress: "14, Cathedral Garden Road, Nungambakkam, Chennai",
+  cards: [
+    {
+      id: 1,
+      type: "DAKSHIN PAY",
+      balance: 2450,
+      points: 420,
+      card_number: "4582 •••• •••• 7741",
+      holder_name: "Arjun Nair",
+      expiry_date: "09/28",
+    },
+  ],
+};
 
-export const cartData = [
-    {
-        food_id: 2,
-        name: "Crispy Baked French Fries",
-        description: "Crispy Baked French Fries",
-        price: 8,
-        food_image: images?.baked_fries,
-        quantity: 1
-    },
-    {
-        food_id: 3,
-        name: "Chicken Burger with Honey Mustard",
-        description: "Crispy Chicken Burger with Honey Mustard Coleslaw",
-        price: 25,
-        food_image: images?.burger_1,
-        quantity: 2
-    },
-    {
-        food_id: 3,
-        name: "Chicken Burger with Honey Mustard",
-        description: "Crispy Chicken Burger with Honey Mustard Coleslaw",
-        price: 25,
-        food_image: images?.burger_1,
-        quantity: 2
-    },
-   
-  
-]
+export const initialCartData = [
+  {
+    food_id: 1,
+    name: "Mysore Ghee Masala Dosa",
+    region: "Karnataka",
+    price: 165,
+    food_image: images.masala_dosa,
+    quantity: 1,
+    isVeg: true,
+  },
+  {
+    food_id: 16,
+    name: "Kumbakonam Degree Filter Coffee",
+    region: "Tamil Nadu",
+    price: 75,
+    food_image: images.filter_coffee,
+    quantity: 2,
+    isVeg: true,
+  },
+];
+
+export const initialOrdersData = [
+  {
+    id: "DK-5042",
+    date: "Today, 09:15 AM",
+    branch: "Chennai — Anna Nagar",
+    mode: "Delivery",
+    status: "Out for Delivery",
+    total: 425,
+    items: [
+      { name: "Mallige Idli & Sambar", quantity: 2, price: 110 },
+      { name: "Crispy Medu Vada Trio", quantity: 1, price: 120 },
+      { name: "Kumbakonam Degree Filter Coffee", quantity: 1, price: 75 },
+    ],
+  },
+  {
+    id: "DK-4988",
+    date: "14 May 2026, 01:30 PM",
+    branch: "Bengaluru — Indiranagar",
+    mode: "Dine-In Pickup",
+    status: "Delivered",
+    total: 680,
+    items: [
+      { name: "Grand Banana Leaf Sadhya", quantity: 1, price: 360 },
+      { name: "Karaikudi Chicken Chettinad", quantity: 1, price: 320 },
+    ],
+  },
+];
+
+export const initialReservationsData = [
+  {
+    id: "RES-208",
+    branch: "Chennai — Anna Nagar",
+    date: "2026-05-24",
+    time: "01:00 PM (Banana Leaf Lunch)",
+    guests: 4,
+    guestName: "Arjun Nair",
+    notes: "Traditional banana leaf seating near courtyard",
+    status: "Confirmed",
+  },
+];
 
 const dummyData = {
-    menuData,
-    foodData,
-    userProfile,
-    cartData
-}
+  restaurantInfo,
+  branchesData,
+  menuData,
+  foodData,
+  userProfile,
+  initialCartData,
+  initialOrdersData,
+  initialReservationsData,
+};
 
-export default dummyData
+export default dummyData;
