@@ -1,16 +1,16 @@
-
-import './App.css';
-import {
-	BrowserRouter as Router
-} from 'react-router-dom'
-import Layout  from './pages/Layout';
+import "./App.css";
+import { HashRouter as Router } from "react-router-dom";
+import Layout from "./pages/Layout";
+import { RestaurantProvider } from "./context/RestaurantContext";
 
 function App() {
-	return (
-		<Router>
-			<Layout />
-		</Router>
-	);
+  return (
+    <RestaurantProvider>
+      <Router>
+        <Layout />
+      </Router>
+    </RestaurantProvider>
+  );
 }
 
 export default App;

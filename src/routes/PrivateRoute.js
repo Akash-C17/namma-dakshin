@@ -1,29 +1,14 @@
-import React from 'react'
-import { Navigate, useLocation } from 'react-router-dom';
-import { Login } from '../pages';
-import dummyData from '../utils/dummyData'
+import React from "react";
+import { Login } from "../pages";
+import { useRestaurant } from "../context/RestaurantContext";
 
-function PrivateRoute({children,route}) {
-    const { authenticated } = dummyData?.userProfile
-    const location = useLocation()
+function PrivateRoute({ children, route }) {
+  const { user } = useRestaurant();
 
-    /*if the page does not require any permission*/
-    if (!route?.permission) {
-        return children;
-    } else {
-
-        /**check if user is authenticated */
-        if (authenticated) {
-            /**show page */
-            return children;
-        } else {
-            /**redirect to login or show login as context provider or login as child */
-             return <Login/> 
-            // <Navigate to="/login" state={{from:location}} replace/>
-        }
-
-    }
-
+  if (!route?.permission || user?.authenticated) {
+    return children;
+  }
+  return <Login />;
 }
 
-export default PrivateRoute
+export default PrivateRoute;

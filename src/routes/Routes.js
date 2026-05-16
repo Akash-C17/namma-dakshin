@@ -1,102 +1,136 @@
 import {
-    HomeIcon,
-    ChatAlt2Icon,
-    HeartIcon,
-    ClipboardListIcon,
-    CogIcon,
-    CashIcon,
-} from '@heroicons/react/outline'
-import { 
-    FoodDetails,
-    Home, 
-    Orders,
-    Login,
-    ErrorPage
-} from '../pages'
+  HomeIcon,
+  CalendarIcon,
+  HeartIcon,
+  ClipboardListIcon,
+  CogIcon,
+  CashIcon,
+} from "@heroicons/react/outline";
+import {
+  FoodDetails,
+  Home,
+  Orders,
+  Favorites,
+  Reservations,
+  Wallet,
+  Settings,
+  Login,
+  ErrorPage,
+} from "../pages";
 
-const icon_style = "h-6 w-6 text-gray-500 hover:text-white"
+const iconStyle = "h-5 w-5";
 
 export const LeftBarRoutes = [
-    {
-        id: 1,
-        name: 'Home',
-        route: '/',
-        icon: <HomeIcon className= {icon_style} />
-    },
-    {
-        id: 2,
-        name: 'Chat',
-        route: '/chat',
-        icon: <ChatAlt2Icon className={icon_style} />
-    },
-    {
-        id: 3,
-        name: 'Wallet',
-        route: '/wallet',
-        icon: <CashIcon className={icon_style} />
-    },
-    {
-        id: 4,
-        name: 'Orders',
-        route: '/orders',
-        icon: <ClipboardListIcon className={icon_style} />
-    },
-    {
-        id: 5,
-        name: 'Favorite',
-        route: '/favorite',
-        icon: <HeartIcon className={icon_style} />
-    },
-    {
-        id: 6,
-        name: 'Settings',
-        route: '/settings',
-        icon: <CogIcon className= {icon_style} />
-    },
-]
+  {
+    id: 1,
+    name: "Menu",
+    route: "/",
+    icon: <HomeIcon className={iconStyle} />,
+  },
+  {
+    id: 2,
+    name: "Orders",
+    route: "/orders",
+    icon: <ClipboardListIcon className={iconStyle} />,
+  },
+  {
+    id: 3,
+    name: "Saved",
+    route: "/favorite",
+    icon: <HeartIcon className={iconStyle} />,
+  },
+  {
+    id: 4,
+    name: "Reserve",
+    route: "/reservations",
+    icon: <CalendarIcon className={iconStyle} />,
+  },
+  {
+    id: 5,
+    name: "Wallet",
+    route: "/wallet",
+    icon: <CashIcon className={iconStyle} />,
+  },
+  {
+    id: 6,
+    name: "Branches",
+    route: "/settings",
+    icon: <CogIcon className={iconStyle} />,
+  },
+];
 
 export const ChildRoutes = [
-    {
-        path: "/",
-        exact: true,
-        name: "Home",
-        element: Home,
-        permission: false,
-    },
-    {
-        path: "/foodDetails",
-        exact: true,
-        name: "FoodDetails",
-        element: FoodDetails,
-        permission: false,
-    },
-    {
-        path: "/orders",
-        exact: true,
-        name: "Orders",
-        element: Orders,
-        permission: true,
-    },
-    {
-        path: "/login",
-        exact: true,
-        name: "Login",
-        element: Login,
-        permission: false,
-    },
-    {
-        path: "*",
-        exact: true,
-        name: "ErrorPage",
-        element: ErrorPage,
-        permission: false,
-    },
-    
-]
+  {
+    path: "/",
+    name: "Home",
+    element: Home,
+    permission: false,
+  },
+  {
+    path: "/food/:id",
+    name: "FoodDetails",
+    element: FoodDetails,
+    permission: false,
+  },
+  {
+    path: "/foodDetails",
+    name: "FoodDetailsLegacy",
+    element: FoodDetails,
+    permission: false,
+  },
+  {
+    path: "/orders",
+    name: "Orders",
+    element: Orders,
+    permission: false,
+  },
+  {
+    path: "/favorite",
+    name: "Favorites",
+    element: Favorites,
+    permission: false,
+  },
+  {
+    path: "/reservations",
+    name: "Reservations",
+    element: Reservations,
+    permission: false,
+  },
+  {
+    path: "/chat",
+    name: "ReservationsAlias",
+    element: Reservations,
+    permission: false,
+  },
+  {
+    path: "/wallet",
+    name: "Wallet",
+    element: Wallet,
+    permission: false,
+  },
+  {
+    path: "/settings",
+    name: "Settings",
+    element: Settings,
+    permission: false,
+  },
+  {
+    path: "/login",
+    name: "Login",
+    element: Login,
+    permission: false,
+  },
+  {
+    path: "*",
+    name: "ErrorPage",
+    element: ErrorPage,
+    permission: false,
+  },
+];
 
 const routes = {
-    LeftBarRoutes,
-    ChildRoutes
-}
+  LeftBarRoutes,
+  ChildRoutes,
+};
 
 export default routes;
