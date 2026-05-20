@@ -1,90 +1,30 @@
-<h1 align="center">
-  <img alt="cgapp logo" src="https://raw.githubusercontent.com/CossyCossy/pika-food-web/master/src/assets/gitimages/react.png" width="224px"/><br/>
-  Pika Food Delivery Web App
-</h1>
-<p align="center">Pika Food is a food delivery webapp just like Uber Eats or Glovo built on <b>React</b> and <b>Tailwind Css</b>.</p>
+# Namma Dakshin — Authentic South Indian Restaurant Website
 
-<p align="center"><a href="https://docs.expo.dev/get-started/create-a-new-app/" 
-target="_blank"><img src="https://img.shields.io/badge/React-%5E18.2.1-00ADD8?style=for-the-badge&logo=react" alt="react version" /></a>&nbsp;
-<a href="https://reactnative.dev/" 
-target="_blank"><img src="https://img.shields.io/badge/Tailwind%20Css-v1-red?style=for-the-badge&logo=tailwindcss&logoColor=blue" alt="tailwind css version" />
- </p>
+A full-featured South Indian restaurant ordering, table reservation, and culinary showcase web application built with **React 18**, **Tailwind CSS**, and **React Router v6**.
 
- <br />
+## Live Demo
+- Deployed on GitHub Pages: `https://akash-c17.github.io/namma-dakshin`
 
-# 🧐 Project Design
+## Key Features
+- **Curated South Indian Menu (18 Dishes across 7 Categories)**:
+  - *Dosa & Uttapam*: Mysore Ghee Masala Dosa, Onion Rava Roast Dosa, Panchratna Uttapam, Andhra MLA Pesarattu
+  - *Idli & Tiffin*: Mallige Idli & Sambar, Crispy Medu Vada Trio, Kovil Ghee Ven Pongal
+  - *Rice & Biryani*: Hyderabadi Dum Chicken Biryani, Mysuru Bisi Bele Bath, Temple Curd Rice, Grand Banana Leaf Sadhya
+  - *Chettinad & Curries*: Karaikudi Chicken Chettinad, Madurai Bun Parotta & Salna, Pepper Tamarind Milagu Rasam
+  - *Kerala Specials*: Kerala Appam & Coconut Stew
+  - *Filter Coffee & Sweets*: Kumbakonam Degree Filter Coffee, Royal Ghee Mysore Pak, Saffron Cashew Semiya Payasam
+- **Interactive Order Tray & Dakshin Pay Wallet**: Live cart quantity steppers, delivery vs. dine-in pickup toggle, promo code (`DAKSHIN15`), GST calculation, and wallet top-up.
+- **Dish Detail Pages & Favourites**: Regional origin, spice rating, prep time, ingredients list, and persistent wishlist.
+- **Banana Leaf Table Reservations**: Book tables across flagship kitchens in Chennai (Anna Nagar), Bengaluru (Indiranagar), and Kochi (Fort Kochi).
+- **Orders & Kitchen Tracker**: Live preparation status and one-click reordering.
 
-- Screen one
-<div align="row">
-<img alt="cgapp logo" src="https://raw.githubusercontent.com/CossyCossy/pika-food-web/master/src/assets/gitimages/1.png"  width="800px" height="400px"/>
-</div>
-
-- Screen two
-<div align="row">
-<img alt="cgapp logo" src="https://raw.githubusercontent.com/CossyCossy/pika-food-web/master/src/assets/gitimages/2.png"  width="800px" height="400px"/>
-</div>
-
-- Screen three
-<div align="row">
-<img alt="cgapp logo" src="https://raw.githubusercontent.com/CossyCossy/pika-food-web/master/src/assets/gitimages/3.png"  width="800px" height="400px"/>
-</div>
-
-# 📒 Getting Started
-This project was build using React [React](https://reactjs.org/docs/create-a-new-react-app.html) and [Tailwind Css](https://tailwindcss.com/docs/guides/create-react-app)
-
-Clone the repository:
-```
-$ git clone https://github.com/Crunch-Garage/pika-food-web.git
-```
-Get into project directory:
-```
-$ cd pika-food-web/
+## Local Development
+```bash
+npm install
+npm start
 ```
 
-Install the project dependancies:
-``` 
-$ npm install
+## Production Build
+```bash
+npm run build
 ```
-This will install all the project dependencies.
-
-Run the project:
-``` 
-$ npm start
-```
-This will run the app in the development mode. Open [http://localhost:3000](http://localhost:3000)) to view it in your browser.
-
-# 👨‍💻 Tech stack
-
-Here's a brief overview of the tech stack the app is built on.:
-
-- 🚨This project uses the [React](https://reactjs.org/docs/create-a-new-react-app.html) and [Tailwind Css](https://tailwindcss.com/docs/guides/create-react-app).
-
-# ✍️ Contributing
-
-Interested in contributing to the Pika Food Web App project? Thanks so much for your interest! We are always looking for improvements to the project and contributions from open-source developers are greatly appreciated.
-
-# 🌟 Spread the word!
-
-If you want to say thank you and/or support active development of the Pika Food Web App:
-
-- Add a GitHub Star to the project!
-- Check out our website [Crunch Garage](https://crunchgarage.com/) and [GitHub](https://github.com/Crunch-Garage)
- 
-
-Thanks so much for your interest in growing the reach of the Pika Food Web App app!
-
-_**PS:** consider sharing and following our organization ([Crunch Garage](https://github.com/Crunch-Garage)) to continue the development of this project on [Pika Food Web App](https://github.com/Crunch-Garage/pika-food-web) :)_
-
-# ⚠️ License
-
-The Pika Food Web App project is free and open-source software licensed under the GNU General Public License v3.0. All designs were created by [Crunch Garage](https://crunchgarage.com/) and distributed under [MIT](./LICENSE).
-
-
-# 🥷 Author
-
-Cosmas Mbuvi | [Crunch Garage Homepage](https://crunchgarage.com)
-
-# 🍾 Cheers!
-
-Reminder that *you are great, you are enough, and your presence is valued.* If you are struggling with your mental health, please reach out to someone you love and consult a professional. [There are many resources for you to get help in a time of need.](https://www.nimh.nih.gov/health/find-help)
-

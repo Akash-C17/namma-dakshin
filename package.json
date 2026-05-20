@@ -1,7 +1,8 @@
 {
-  "name": "pikafood_web",
-  "version": "0.1.0",
+  "name": "namma-dakshin",
+  "version": "1.0.0",
   "private": true,
+  "homepage": "https://akash-c17.github.io/namma-dakshin",
   "dependencies": {
     "@heroicons/react": "^1.0.6",
     "@testing-library/jest-dom": "^5.16.5",
