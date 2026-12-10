@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/namma-dakshin/static/css/main.0dabb3c4.css",
+    "main.js": "/namma-dakshin/static/js/main.5c93fe00.js",
+    "static/js/787.fd7bf798.chunk.js": "/namma-dakshin/static/js/787.fd7bf798.chunk.js",
+    "static/media/chettinad-chicken.jpg": "/namma-dakshin/static/media/chettinad-chicken.4a2296c8bbc88bb97e42.jpg",
+    "static/media/medu-vada.jpg": "/namma-dakshin/static/media/medu-vada.6d7cd7c7a5d8502e2989.jpg",
+    "static/media/appam-stew.jpg": "/namma-dakshin/static/media/appam-stew.2801502ccb7f5b1a11f4.jpg",
+    "static/media/hyderabadi-biryani.jpg": "/namma-dakshin/static/media/hyderabadi-biryani.16c8e42b6461a1e316bb.jpg",
+    "static/media/uttapam.jpg": "/namma-dakshin/static/media/uttapam.126e9300f77774929b38.jpg",
+    "static/media/rasam.jpg": "/namma-dakshin/static/media/rasam.b901a5d9de883a4edc20.jpg",
+    "static/media/idli-sambar.jpg": "/namma-dakshin/static/media/idli-sambar.e07f76923f862ab468c3.jpg",
+    "static/media/pesarattu.jpg": "/namma-dakshin/static/media/pesarattu.16ddf7d8abf5403fb2f9.jpg",
+    "static/media/masala-dosa.jpg": "/namma-dakshin/static/media/masala-dosa.f3389e6bb4160acc5013.jpg",
+    "static/media/curd-rice.jpg": "/namma-dakshin/static/media/curd-rice.71e1489b84e8e9bb6cce.jpg",
+    "static/media/pongal.jpg": "/namma-dakshin/static/media/pongal.5fe5276a8a3d24007c06.jpg",
+    "static/media/hero-feast.jpg": "/namma-dakshin/static/media/hero-feast.1aa7cc963d454d440862.jpg",
+    "static/media/malabar-parotta.jpg": "/namma-dakshin/static/media/malabar-parotta.58e3a202ad95e07d849f.jpg",
+    "static/media/bisi-bele-bath.jpg": "/namma-dakshin/static/media/bisi-bele-bath.8f7503fea1b5327a050e.jpg",
+    "static/media/rava-dosa.jpg": "/namma-dakshin/static/media/rava-dosa.37fb43d39ad39c515b87.jpg",
+    "static/media/payasam.jpg": "/namma-dakshin/static/media/payasam.ee481e6a9f30774d91bb.jpg",
+    "static/media/mysore-pak.jpg": "/namma-dakshin/static/media/mysore-pak.cf6c686d41b7fb1a3fe3.jpg",
+    "static/media/filter-coffee.jpg": "/namma-dakshin/static/media/filter-coffee.04f2c747cd1b7068c879.jpg",
+    "index.html": "/namma-dakshin/index.html",
+    "main.0dabb3c4.css.map": "/namma-dakshin/static/css/main.0dabb3c4.css.map",
+    "main.5c93fe00.js.map": "/namma-dakshin/static/js/main.5c93fe00.js.map",
+    "787.fd7bf798.chunk.js.map": "/namma-dakshin/static/js/787.fd7bf798.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0dabb3c4.css",
+    "static/js/main.5c93fe00.js"
+  ]
+}
