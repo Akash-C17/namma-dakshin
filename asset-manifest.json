@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/namma-dakshin/static/css/main.0dabb3c4.css",
-    "main.js": "/namma-dakshin/static/js/main.5c93fe00.js",
+    "main.css": "/namma-dakshin/static/css/main.3407b930.css",
+    "main.js": "/namma-dakshin/static/js/main.abc725c8.js",
     "static/js/787.fd7bf798.chunk.js": "/namma-dakshin/static/js/787.fd7bf798.chunk.js",
     "static/media/chettinad-chicken.jpg": "/namma-dakshin/static/media/chettinad-chicken.4a2296c8bbc88bb97e42.jpg",
     "static/media/medu-vada.jpg": "/namma-dakshin/static/media/medu-vada.6d7cd7c7a5d8502e2989.jpg",
@@ -22,12 +22,12 @@
     "static/media/mysore-pak.jpg": "/namma-dakshin/static/media/mysore-pak.cf6c686d41b7fb1a3fe3.jpg",
     "static/media/filter-coffee.jpg": "/namma-dakshin/static/media/filter-coffee.04f2c747cd1b7068c879.jpg",
     "index.html": "/namma-dakshin/index.html",
-    "main.0dabb3c4.css.map": "/namma-dakshin/static/css/main.0dabb3c4.css.map",
-    "main.5c93fe00.js.map": "/namma-dakshin/static/js/main.5c93fe00.js.map",
+    "main.3407b930.css.map": "/namma-dakshin/static/css/main.3407b930.css.map",
+    "main.abc725c8.js.map": "/namma-dakshin/static/js/main.abc725c8.js.map",
     "787.fd7bf798.chunk.js.map": "/namma-dakshin/static/js/787.fd7bf798.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0dabb3c4.css",
-    "static/js/main.5c93fe00.js"
+    "static/css/main.3407b930.css",
+    "static/js/main.abc725c8.js"
   ]
 }
